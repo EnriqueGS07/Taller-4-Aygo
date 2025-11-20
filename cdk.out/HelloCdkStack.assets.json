@@ -1,0 +1,21 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "506360aec2c9dbf616a1dad839fe7736c898a7cc69b83b2d4e10f5faaa7f1094": {
+      "displayName": "HelloCdkStack Template",
+      "source": {
+        "path": "HelloCdkStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "974419361438-us-east-1-c618a5c2": {
+          "bucketName": "cdk-hnb659fds-assets-974419361438-us-east-1",
+          "objectKey": "506360aec2c9dbf616a1dad839fe7736c898a7cc69b83b2d4e10f5faaa7f1094.json",
+          "region": "us-east-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::974419361438:role/cdk-hnb659fds-file-publishing-role-974419361438-us-east-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
