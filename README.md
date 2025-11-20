@@ -98,3 +98,5 @@ Durante el despliegue:
 ### Paso 7: Probar la Función Lambda
 
 Desde el navegador, simplemente abre la URL.
+<img width="1915" height="440" alt="image" src="https://github.com/user-attachments/assets/8ddd7784-ad46-4b41-94b0-bb8661c55f9d" />
+
